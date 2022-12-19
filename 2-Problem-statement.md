@@ -20,4 +20,15 @@ Nedd a automatic light on of system
 |12.|what is duration do you need the prototype | 3 months| constraints|
 |13.|which light is less harmful for eyes| warm light is best for the eyes| Objective|
 |14.|Do you want it to be water resistant| Yes it should be water resistant| Objective|
+
+2.2 Basic survey and Requirement
+|Sl.No| observation of surveys| Requirnment|
+|-----|-----------------------|------------|
+|1.|Automatic light on of system| It should be controled by portable control|
+|2.|Weight| It should be light waight|
+|3.|cost|It should be within budget|
+|4.|Size|it should be covers require area|
+|5.|Design|It should be looking good and easily understandable|
+
+
  
