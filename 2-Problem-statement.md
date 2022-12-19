@@ -1,8 +1,11 @@
 NEED STATEMENT:
+--------------
 
-Nedd a automatic light on of system
+Need a automatic light on of system
+-----------------------------------
 
 2.1 QUESTIONS AND ANSWERS
+-------------------------
 
 |SL.NO|Questions|Answers|Objective/function/constraints|
 |-----|---------|-------|------------------------------|
@@ -22,6 +25,7 @@ Nedd a automatic light on of system
 |14.|Do you want it to be water resistant| Yes it should be water resistant| Objective|
 
 2.2 Basic survey and Requirement
+--------------------------------
 |SL.NO| observation of surveys| Requirnment|
 |-----|-----------------------|------------|
 |1.|Automatic light on of system| It should be controlled by portable control|
@@ -31,6 +35,7 @@ Nedd a automatic light on of system
 |5.|Design| It should be looking good and easily understandable|
 
 2.3 identify the client's objectives
+------------------------------------
 |SL.NO| Objectives|
 |-----|-----------|
 |1.|Portable control|
@@ -40,12 +45,21 @@ Nedd a automatic light on of system
 |5.|should be water resistant|
 
 2.4 Identifying constrains
+---------------------------
 
 |SL.NO| Constrains|
 |-----|-----------|
 |1.|Prototype has to be completed by 3 months|
 |2.|It has to be attached on anywhere|
 |3.|Budget must be around 15000 INR for project, and within 3500 INR for prototype|
+
+2.5 identifying Functions
+-------------------------
+|SL.NO| Functions|
+|-----|----------|
+|1.|It must be automatic and manually lighting system|
+|2.|It has to work on both time day and night|
+
 
 
 
