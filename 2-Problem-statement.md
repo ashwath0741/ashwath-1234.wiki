@@ -25,13 +25,30 @@ Nedd a automatic light on of system
 |SL.NO| observation of surveys| Requirnment|
 |-----|-----------------------|------------|
 |1.|Automatic light on of system| It should be controlled by portable control|
-|2.|Weight| It should be light weeight|
-|3.|Cost|It should be within budget|
+|2.|Weight| It should be light weight|
+|3.|Cost| It should be within budget|
 |4.|Size|it should be covers require area|
-|5.|Design|It should be looking good and easily understandable|
+|5.|Design| It should be looking good and easily understandable|
 
+2.3 identify the client's objectives
 |SL.NO| Objectives|
-|1.|
+|-----|-----------|
+|1.|Portable control|
+|2.|Around 200sqft area is covered by the light|
+|3.|Brightnees of the bulb is 30watt|
+|4.|less westage, Enchanced safty, smaller bills|
+|5.|should be water resistant|
+
+2.4 Identifying constrains
+
+|SL.NO| Constrains|
+|-----|-----------|
+|1.|Prototype has to be completed by 3 months|
+|2.|It has to be attached on anywhere|
+|3.|Budget must be around 15000 INR for project, and within 3500 INR for prototype|
+
+
+
 
 
 
