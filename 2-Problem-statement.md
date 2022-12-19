@@ -16,4 +16,8 @@ Nedd a automatic light on of system
 |8.|which colour light you need to have| white, pink, blue, red, etc...|Constraints|
 |9.| how much area can bulb cover| Around 200sqft| objective|
 |10.|what should be the brightness of bulb in watt| 20 watt| objective|
+|11.|What are the benifts of using this automatic light on of system| Less wastage, Enchanced safety, smaller bills| Objective|
+|12.|what is duration do you need the prototype | 3 months| constraints|
+|13.|which light is less harmful for eyes| warm light is best for the eyes| Objective|
+|14.|Do you want it to be water resistant| Yes it should be water resistant| Objective|
  
