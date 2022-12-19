@@ -11,3 +11,9 @@ Nedd a automatic light on of system
 |3.|what should be the budget of the project| INR 15000 is for the project and INR 3500 prototype.| constraint|
 |4.|what should be the size and shape of the light| shape and size of the bulb area.| objective|
 |5.|How do want it work.| the light has to get on automatically manually 
+|6.|Do you need it be opperated during day and night| It has to work both time day and night| Function|
+|7.|what sort of sensor do you want to have | Portable control| Objective|
+|8.|which colour light you need to have| white, pink, blue, red, etc...|Constraints|
+|9.| how much area can bulb cover| Around 200sqft| objective|
+|10.|what should be the brightness of bulb in watt| 20 watt| objective|
+ 
