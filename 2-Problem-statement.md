@@ -44,6 +44,12 @@ Need a automatic light on of system
 |4.|less westage, Enchanced safty, smaller bills|
 |5.|should be water resistant|
 
+2.3.1 problem Definition version A
+-----------------------------------
+An automatic light should be cover an area of 200 Sqft and if we use it we should be safe from it.
+as this equipment should not give us more electricity bill. It should be able to be used by Bluetooth
+control and it should be waterproof. 
+
 2.4 Identifying constrains
 ---------------------------
 
@@ -52,6 +58,10 @@ Need a automatic light on of system
 |1.|Prototype has to be completed by 3 months|
 |2.|It has to be attached on anywhere|
 |3.|Budget must be around 15000 INR for project, and within 3500 INR for prototype|
+
+2.4.1 problem Definition version B
+----------------------------------------------
+Prototype also should be completed in three months and we should be able to assemble this thing anywhere it is a project costing 15 thousand and it should be prototype within 35000 cost.
 
 2.5 identifying Functions
 -------------------------
