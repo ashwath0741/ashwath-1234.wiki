@@ -10,8 +10,15 @@ Need a automatic light on of system
 |SL.NO| Questions| Answers| Objective/function/constraints|
 |-----|---------|-------|------------------------------|
 |1.|which type of door system is required?| It should be a automatic and controlled by the sensor for open and closing| objective|
-|2.|How do want it work?| The door has to open automatically when a person or vehicle near to the door at certain distance and has to close when a person or car gets in said or out said.| objective|
-|3.| what sort of sensor 
+|2.|where and all do u wanna have this system installed ?| House doors shop shetter and parking lot.| objective|  
+|3.|what sort of sensor do you want to have ?| portable control |objective|
+|4.|what is the time duration do you need the prototype ?|within 4 months| constraint|
+|5.|what should be the budget of the project?| INR 10000 is for the project and INR 3,500 for prototype.|
+|6.|what is the compatibility version of Arduion?| version 4.0| objective|
+|7.|how many bluetooth devices can be connected at a time?| 128 devices| constraints|
+|8.|what is power usage of Arduino mega 2560?| 200mA| constraints|
+|9.|what is the response time?|less then 1 second| Function|
+|10.|
 2.2 Basic survey and Requirement
 --------------------------------
 |SL.NO| observation of surveys| Requirnment|
