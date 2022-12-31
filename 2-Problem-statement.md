@@ -1,7 +1,7 @@
 NEED STATEMENT:
 --------------
 
-Need a automatic light on of system
+The automatic door open and close system
 -----------------------------------
 
 2.1 QUESTIONS AND ANSWERS
@@ -13,23 +13,29 @@ Need a automatic light on of system
 |2.|where and all do u wanna have this system installed ?| House doors shop shetter and parking lot.| objective|  
 |3.|what sort of sensor do you want to have ?| portable control |objective|
 |4.|what is the time duration do you need the prototype ?|within 4 months| constraint|
-|5.|what should be the budget of the project?| INR 10000 is for the project and INR 3,500 for prototype.|
+|5.|what should be the budget of the project?| INR 10000 is for the project and INR 3,500 for prototype.| constraints|
 |6.|what is the compatibility version of Arduion?| version 4.0| objective|
 |7.|how many bluetooth devices can be connected at a time?| 128 devices| constraints|
 |8.|what is power usage of Arduino mega 2560?| 200mA| constraints|
 |9.|what is the response time?|less then 1 second| Function|
-|10.|
+|10.|what is total power consumtion ?| 1,0200 amps| constraints|
+|11.|which micro controller is used?| At mega 328P|objective|
+
 2.2 Basic survey and Requirement
 --------------------------------
 |SL.NO| observation of surveys| Requirnment|
 |-----|-----------------------|------------|
-
+|1.|automated bluetooth control door| it should be automatic|
+|2.|weighht|it should be light wight|
+|3.|size|it should be compact and small|
+|4.|cost| must be with in budget|
+|5.|design| it should be good looking|
 
 2.3 identify the client's objectives
 ------------------------------------
 |SL.NO| Objectives|
 |-----|-----------|
-
+|1.|
 
 2.3.1 problem Definition version A
 -----------------------------------
