@@ -9,7 +9,7 @@ The automatic door open and close system
 
 |SL.NO| Questions| Answers| Objective/function/constraints|
 |-----|---------|-------|------------------------------|
-|1.|which type of door system is required?| It should be a automatic and controlled by the sensor for open and closing| objective|
+|1.|which type of door system is required?| It should be a automatic and controlled by the bluetooth for open and closing.| objective|
 |2.|where and all do u wanna have this system installed ?| House doors shop shetter and parking lot.| objective|  
 |3.|what sort of sensor do you want to have ?| portable control |objective|
 |4.|what is the time duration do you need the prototype ?|within 4 months| constraint|
@@ -35,7 +35,11 @@ The automatic door open and close system
 ------------------------------------
 |SL.NO| Objectives|
 |-----|-----------|
-|1.|
+|1.|it should be automatic control by bluetooth|
+|2.|it has to be portable control|
+|3.|used in house door and shop shutter and parking lot|
+|4||compatibility version 4.0|
+|5.|micro controller is at mega 328p|
 
 2.3.1 problem Definition version A
 -----------------------------------
@@ -46,7 +50,9 @@ The automatic door open and close system
 
 |SL.NO| Constrains|
 |-----|-----------|
-
+|1.|budget must be around 10,000 INR for project and INR 3,500 prototype|
+|2.|prototype is completed by within 4 months|
+|3.|
 
 2.4.1 problem Definition version B
 ----------------------------------------------
