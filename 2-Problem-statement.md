@@ -18,8 +18,9 @@ The automatic door open and close system
 |7.|how many bluetooth devices can be connected at a time?| 128 devices| constraints|
 |8.|what is power usage of Arduino mega 2560?| 200mA| constraints|
 |9.|what is the response time?|less then 1 second| Function|
-|10.|what is total power consumtion ?| 1,0200 amps| constraints|
+|10.|what is total power consumtion ?| 1.0200 amps| constraints|
 |11.|which micro controller is used?| At mega 328P|objective|
+|12.| do you need it be operated during day or night| both the time it has to work| function|
 
 2.2 Basic survey and Requirement
 --------------------------------
@@ -52,7 +53,11 @@ The automatic door open and close system
 |-----|-----------|
 |1.|budget must be around 10,000 INR for project and INR 3,500 prototype|
 |2.|prototype is completed by within 4 months|
-|3.|
+|3.|total power consumption is 1.0200amps|
+|4.|power usage of Arduino mega 2560 is 200mA|
+|5.|128 devices must be connected at a same time|
+
+
 
 2.4.1 problem Definition version B
 ----------------------------------------------
@@ -61,7 +66,8 @@ The automatic door open and close system
 -------------------------
 |SL.NO| Functions|
 |-----|----------|
-
+|1.|The door is open and close, the Owner advises|
+|2.|The door should work day and night|
 
 2.5.1 problem Definition version C
 --------------------------------------
